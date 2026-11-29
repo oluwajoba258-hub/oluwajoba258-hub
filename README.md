@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Your Name]
+# 👋 Hi, I'm Oluwajoba Afolabi
 
 📊 **Data Analyst in the making** | Learning with **Amdor Analytics** | Open to US-based opportunities
 
@@ -37,8 +37,8 @@ Analyzed sales data using Python to uncover trends, identify top performers, and
 ## 📫 Let's connect
 
 - **GitHub:** [github.com/oluwajoba258-hub](https://github.com/oluwajoba258-hub)
-- **LinkedIn:** [your LinkedIn URL]
-- **Email:** [your email]
+- **LinkedIn:** [linkedin.com/oluwajobaafolabi](https://www.linkedin.com/oluwajobaafolabi)
+- **Email:** [oluwajoba258@gmail.com](mailto:oluwajoba258@gmail.com)
 
 ---
 
